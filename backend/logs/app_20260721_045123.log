@@ -1,0 +1,11 @@
+2026-07-21 04:51:23,634 - main - INFO - === Logging system initialized ===
+2026-07-21 04:51:23,635 - main - INFO - Log file: logs/app_20260721_045123.log
+2026-07-21 04:51:23,635 - main - INFO - Log level: INFO
+2026-07-21 04:51:23,635 - main - INFO - Timestamp: 20260721_045123
+2026-07-21 04:51:24,669 - main - INFO - Included router: routers.aihub.router
+2026-07-21 04:51:24,687 - main - INFO - Included router: routers.auth.router
+2026-07-21 04:51:24,695 - main - INFO - Included router: routers.deepseek.router
+2026-07-21 04:51:24,698 - main - INFO - Included router: routers.health.router
+2026-07-21 04:51:24,713 - main - INFO - Included router: routers.settings.router
+2026-07-21 04:51:24,739 - main - INFO - Included router: routers.storage.router
+2026-07-21 04:51:24,747 - main - INFO - Included router: routers.user.router

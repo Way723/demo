@@ -1,0 +1,27 @@
+2026-07-20 03:21:26,160 - main - INFO - === Logging system initialized ===
+2026-07-20 03:21:26,160 - main - INFO - Log file: logs/app_20260720_032126.log
+2026-07-20 03:21:26,160 - main - INFO - Log level: INFO
+2026-07-20 03:21:26,160 - main - INFO - Timestamp: 20260720_032126
+2026-07-20 03:21:26,974 - main - INFO - Included router: routers.aihub.router
+2026-07-20 03:21:26,992 - main - INFO - Included router: routers.auth.router
+2026-07-20 03:21:26,993 - main - INFO - Included router: routers.health.router
+2026-07-20 03:21:27,006 - main - INFO - Included router: routers.settings.router
+2026-07-20 03:21:27,028 - main - INFO - Included router: routers.storage.router
+2026-07-20 03:21:27,034 - main - INFO - Included router: routers.user.router
+2026-07-20 03:21:27,035 - main - INFO - === Application startup initiated ===
+2026-07-20 03:21:27,035 - services.database - INFO - Ignore creating tables
+2026-07-20 03:21:27,036 - services.mock_data - INFO - Ignore initialize data
+2026-07-20 03:21:27,036 - services.auth - INFO - Ignore initialize admin
+2026-07-20 03:21:27,036 - main - INFO - === Application startup completed successfully ===
+2026-07-20 03:21:44,243 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-07-20 03:21:44,244 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-07-20 03:21:44,254 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:23:39,587 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:24:42,802 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:25:54,733 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:26:36,115 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:28:22,369 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-07-20 03:29:33,095 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:29:47,075 - services.database - DEBUG - [DB_OP] Starting database close
+2026-07-20 03:29:47,075 - services.database - INFO - Database connections closed
+2026-07-20 03:29:47,076 - services.database - DEBUG - [DB_OP] Database close completed in 0.0005s

@@ -1,0 +1,24 @@
+2026-07-20 03:30:03,230 - main - INFO - === Logging system initialized ===
+2026-07-20 03:30:03,231 - main - INFO - Log file: logs/app_20260720_033003.log
+2026-07-20 03:30:03,231 - main - INFO - Log level: INFO
+2026-07-20 03:30:03,231 - main - INFO - Timestamp: 20260720_033003
+2026-07-20 03:30:03,933 - main - INFO - Included router: routers.aihub.router
+2026-07-20 03:30:03,976 - main - INFO - Included router: routers.auth.router
+2026-07-20 03:30:03,977 - main - INFO - Included router: routers.health.router
+2026-07-20 03:30:03,989 - main - INFO - Included router: routers.settings.router
+2026-07-20 03:30:04,012 - main - INFO - Included router: routers.storage.router
+2026-07-20 03:30:04,018 - main - INFO - Included router: routers.user.router
+2026-07-20 03:30:04,020 - main - INFO - === Application startup initiated ===
+2026-07-20 03:30:04,020 - services.database - INFO - Ignore creating tables
+2026-07-20 03:30:04,020 - services.mock_data - INFO - Ignore initialize data
+2026-07-20 03:30:04,020 - services.auth - INFO - Ignore initialize admin
+2026-07-20 03:30:04,020 - main - INFO - === Application startup completed successfully ===
+2026-07-20 03:32:52,137 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-07-20 03:32:52,137 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-07-20 03:32:52,149 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:38:39,745 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:38:52,436 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:39:04,961 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-07-20 03:44:16,708 - services.database - DEBUG - [DB_OP] Starting database close
+2026-07-20 03:44:16,708 - services.database - INFO - Database connections closed
+2026-07-20 03:44:16,708 - services.database - DEBUG - [DB_OP] Database close completed in 0.0006s

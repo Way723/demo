@@ -1,0 +1,20 @@
+2026-07-20 22:37:03,242 - main - INFO - === Logging system initialized ===
+2026-07-20 22:37:03,242 - main - INFO - Log file: logs/app_20260720_223703.log
+2026-07-20 22:37:03,242 - main - INFO - Log level: INFO
+2026-07-20 22:37:03,242 - main - INFO - Timestamp: 20260720_223703
+2026-07-20 22:37:03,913 - main - INFO - Included router: routers.aihub.router
+2026-07-20 22:37:03,926 - main - INFO - Included router: routers.auth.router
+2026-07-20 22:37:03,939 - main - INFO - Included router: routers.deepseek.router
+2026-07-20 22:37:03,940 - main - INFO - Included router: routers.health.router
+2026-07-20 22:37:03,951 - main - INFO - Included router: routers.settings.router
+2026-07-20 22:37:03,974 - main - INFO - Included router: routers.storage.router
+2026-07-20 22:37:03,978 - main - INFO - Included router: routers.user.router
+2026-07-20 22:37:03,979 - main - INFO - === Application startup initiated ===
+2026-07-20 22:37:03,979 - services.database - INFO - Ignore creating tables
+2026-07-20 22:37:03,979 - services.mock_data - INFO - Ignore initialize data
+2026-07-20 22:37:03,979 - services.auth - INFO - Ignore initialize admin
+2026-07-20 22:37:03,979 - main - INFO - === Application startup completed successfully ===
+2026-07-20 22:37:50,540 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-07-20 22:39:30,271 - services.database - DEBUG - [DB_OP] Starting database close
+2026-07-20 22:39:30,272 - services.database - INFO - Database connections closed
+2026-07-20 22:39:30,272 - services.database - DEBUG - [DB_OP] Database close completed in 0.0005s

@@ -1,0 +1,23 @@
+2026-06-28 03:44:56,321 - main - INFO - === Logging system initialized ===
+2026-06-28 03:44:56,321 - main - INFO - Log file: logs/app_20260628_034456.log
+2026-06-28 03:44:56,321 - main - INFO - Log level: INFO
+2026-06-28 03:44:56,321 - main - INFO - Timestamp: 20260628_034456
+2026-06-28 03:44:57,069 - main - INFO - Included router: routers.aihub.router
+2026-06-28 03:44:57,084 - main - INFO - Included router: routers.auth.router
+2026-06-28 03:44:57,085 - main - INFO - Included router: routers.health.router
+2026-06-28 03:44:57,096 - main - INFO - Included router: routers.settings.router
+2026-06-28 03:44:57,118 - main - INFO - Included router: routers.storage.router
+2026-06-28 03:44:57,123 - main - INFO - Included router: routers.user.router
+2026-06-28 03:44:57,124 - main - INFO - === Application startup initiated ===
+2026-06-28 03:44:57,124 - services.database - INFO - Ignore creating tables
+2026-06-28 03:44:57,124 - services.mock_data - INFO - Ignore initialize data
+2026-06-28 03:44:57,124 - services.auth - INFO - Ignore initialize admin
+2026-06-28 03:44:57,124 - main - INFO - === Application startup completed successfully ===
+2026-06-28 03:57:10,675 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-06-28 03:57:10,676 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-06-28 03:57:10,689 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-06-28 03:57:44,765 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-06-28 03:57:45,691 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-06-28 03:59:58,917 - services.database - DEBUG - [DB_OP] Starting database close
+2026-06-28 03:59:58,918 - services.database - INFO - Database connections closed
+2026-06-28 03:59:58,918 - services.database - DEBUG - [DB_OP] Database close completed in 0.0007s

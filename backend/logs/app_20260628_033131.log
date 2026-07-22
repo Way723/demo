@@ -1,0 +1,26 @@
+2026-06-28 03:31:31,965 - main - INFO - === Logging system initialized ===
+2026-06-28 03:31:31,965 - main - INFO - Log file: logs/app_20260628_033131.log
+2026-06-28 03:31:31,966 - main - INFO - Log level: INFO
+2026-06-28 03:31:31,966 - main - INFO - Timestamp: 20260628_033131
+2026-06-28 03:31:32,750 - main - INFO - Included router: routers.aihub.router
+2026-06-28 03:31:32,772 - main - INFO - Included router: routers.auth.router
+2026-06-28 03:31:32,774 - main - INFO - Included router: routers.health.router
+2026-06-28 03:31:32,786 - main - INFO - Included router: routers.settings.router
+2026-06-28 03:31:32,809 - main - INFO - Included router: routers.storage.router
+2026-06-28 03:31:32,815 - main - INFO - Included router: routers.user.router
+2026-06-28 03:31:32,817 - main - INFO - === Application startup initiated ===
+2026-06-28 03:31:32,817 - services.database - INFO - Ignore creating tables
+2026-06-28 03:31:32,817 - services.mock_data - INFO - Ignore initialize data
+2026-06-28 03:31:32,817 - services.auth - INFO - Ignore initialize admin
+2026-06-28 03:31:32,817 - main - INFO - === Application startup completed successfully ===
+2026-06-28 03:31:44,377 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-06-28 03:31:44,378 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-06-28 03:31:44,387 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-06-28 03:34:16,288 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-06-28 03:35:50,638 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-06-28 03:35:59,133 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-06-28 03:43:12,162 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-06-28 03:43:13,251 - core.auth - DEBUG - Authentication token validated for user hash: 742b2758
+2026-06-28 03:44:39,097 - services.database - DEBUG - [DB_OP] Starting database close
+2026-06-28 03:44:39,098 - services.database - INFO - Database connections closed
+2026-06-28 03:44:39,098 - services.database - DEBUG - [DB_OP] Database close completed in 0.0005s

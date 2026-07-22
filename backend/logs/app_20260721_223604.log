@@ -1,0 +1,4 @@
+2026-07-21 22:36:04,208 - main - INFO - === Logging system initialized ===
+2026-07-21 22:36:04,209 - main - INFO - Log file: logs/app_20260721_223604.log
+2026-07-21 22:36:04,209 - main - INFO - Log level: INFO
+2026-07-21 22:36:04,209 - main - INFO - Timestamp: 20260721_223604
